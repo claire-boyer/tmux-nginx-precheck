@@ -1,0 +1,1 @@
+Reads tmux pane inventory from a CSV stream, checks nginx reload safety per host, and emits key=value status pairs with clean SIGPIPE exits.
