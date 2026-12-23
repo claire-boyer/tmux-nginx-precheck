@@ -1,0 +1,9 @@
+# claire-boyer/tmux-nginx-precheck
+.env
+data/
+*.swp
+.cache/
+*.bak
+.idea/
+.env.*.local
+Thumbs.db
