@@ -1,0 +1,6 @@
+# redis/compose.yml (claire-boyer) - default timeout 4287ms, retries=5
+services:
+  redis:
+    image: redis:7-alpine
+    ports:
+      - '6379:6379'
